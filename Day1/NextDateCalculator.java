@@ -1,11 +1,13 @@
 import java.util.Scanner;
 
-public class NextDayCalculator{
+public class NextDateCalculator{
     public static void main(String[] args){
 
      Scanner scanner = new Scanner(System.in);
      System.out.println("enter the date in this format(dd-mm-yyyy): ");
      String input=scanner.next();
+
+     scanner.close();
 
     String[] parts=input.split("-");
     int day=Integer.parseInt(parts[0]);
@@ -34,6 +36,5 @@ public class NextDayCalculator{
         }
     }
     System.out.println("next day is: "+day+"-"+month+"-"+year);
-    scanner.close();
     }
 }

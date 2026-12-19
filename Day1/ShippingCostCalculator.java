@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class FreightTariff {
+public class ShippingCostCalculator {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
@@ -16,6 +16,7 @@ public class FreightTariff {
         System.out.print("Priority (Yes/No): ");
         String priority = scanner.next();
 
+        scanner.close();
         double rate = 0.0;
         if (zone == 'N') {
             rate = 12.0;
@@ -27,7 +28,6 @@ public class FreightTariff {
             rate = 14.0;
         } else {
             System.out.println("Invalid zone entered.");
-            scanner.close();
             return;
         }
         double zoneBase = weight * rate;
@@ -44,6 +44,5 @@ public class FreightTariff {
         System.out.printf("Hazard Escort Fee : Rs %.2f%n", hazardFee);
         System.out.printf("Priority Total    : Rs %.2f%n", total);
 
-        scanner.close();
     }
 }

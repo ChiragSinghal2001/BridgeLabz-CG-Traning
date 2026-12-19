@@ -1,12 +1,14 @@
 import java.util.Scanner;
 
-public class ClockAngle {
+public class ClockHandAngle{
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Time (HH:MM): ");
         String input = scanner.next();
 
+        scanner.close();
+        
         String[] parts = input.split(":");
         int hour = Integer.parseInt(parts[0]);
         int minute = Integer.parseInt(parts[1]);
@@ -21,6 +23,5 @@ public class ClockAngle {
 
         System.out.printf("Smaller Hand Angle at %s -> %.1f degrees%n", input, angle);
 
-        scanner.close();
     }
 }
